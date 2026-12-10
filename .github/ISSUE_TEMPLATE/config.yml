@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Report
+    url: https://github.com/airemotex/airemotex-releases/blob/main/SECURITY.md
+    about: Please report security vulnerabilities privately rather than opening a public issue.
+  - name: Account, Billing & Enterprise Support
+    url: mailto:support@airemotex.com
+    about: Contact support@airemotex.com for account issues, licensing, or private inquiries.
+  - name: Official Website & Documentation
+    url: https://airemotex.com
+    about: Visit airemotex.com for product overview, downloads, and documentation.
