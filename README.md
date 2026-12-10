@@ -12,6 +12,7 @@ Official client distribution repository and public issue tracker for **[AIRemote
 | --- | --- | --- |
 | **Windows 10/11 (x64)** | Desktop Workbench Installer *(Recommended)* | [`AIRemoteX-Desktop-Setup-win64.exe`](https://github.com/airemotex/airemotex-releases/releases/latest/download/AIRemoteX-Desktop-Setup-win64.exe) |
 | **Windows 10/11 (x64)** | Desktop Portable Archive & Managed Endpoint (`aro-endpoint.exe`) | [Browse Latest Release Assets](https://github.com/airemotex/airemotex-releases/releases/latest) |
+| **Linux (x64 / ARM64)** | Headless Managed Endpoint (`aro-endpoint-linux-amd64`, `aro-endpoint-linux-arm64`) | [Browse Latest Release Assets](https://github.com/airemotex/airemotex-releases/releases/latest) |
 | **Android (ARM64)** | Mobile App APK | [`AIRemoteX-android-arm64.apk`](https://github.com/airemotex/airemotex-releases/releases/latest/download/AIRemoteX-android-arm64.apk) |
 | **macOS (Apple Silicon / Intel)** | Headless CLI & MCP Server (`aro-darwin-arm64`, `aro-darwin-amd64`) | [Browse Latest Release Assets](https://github.com/airemotex/airemotex-releases/releases/latest) |
 | **Linux (x64 / ARM64)** | Headless CLI & MCP Server (`aro-linux-amd64`, `aro-linux-arm64`) | [Browse Latest Release Assets](https://github.com/airemotex/airemotex-releases/releases/latest) |
